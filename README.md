@@ -59,3 +59,9 @@ requirements.txt
 - Unit tests with pytest
 - Airflow DAG version
 - Dashboard on the gold tables
+
+## Dashboard
+
+![Loan risk dashboard](docs/dashboard.png)
+
+Charts on the gold tables: monthly missed and late payment rates, and charge-off rates by vintage and product.
